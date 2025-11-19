@@ -1,0 +1,455 @@
+City,Population
+Billings,"115,689"
+Missoula,"73,300"
+Great Falls,"60,381"
+Bozeman,"51,574"
+Butte-Silver Bow,"35,017"
+Helena,"32,060"
+Kalispell,"24,260"
+Belgrade,"10,555"
+Havre,"9,417"
+Anaconda-Deer Lodge County,"9,380"
+Helena Valley Southeast,"9,316"
+Helena Valley West Central,"8,550"
+Miles City,"8,441"
+Livingston,"8,110"
+Evergreen,"7,988"
+Whitefish,"7,783"
+Laurel,"7,164"
+Lockwood,"7,162"
+Sidney,"6,240"
+Lewistown,"5,967"
+Four Corners,"5,649"
+Columbia Falls,"5,304"
+Orchard Homes,"5,170"
+Polson,"5,161"
+Glendive,"4,928"
+Bigfork,"4,683"
+Helena Valley Northwest,"4,653"
+Hamilton,"4,632"
+Lolo,"4,338"
+Malmstrom AFB,"4,098"
+Dillon,"3,930"
+Hardin,"3,754"
+Helena Valley Northeast,"3,607"
+North Browning,"3,253"
+Glasgow,"3,192"
+Big Sky,"3,141"
+Shelby,"3,139"
+Cut Bank,"3,049"
+Deer Lodge,"2,938"
+Conrad,"2,758"
+Libby,"2,745"
+Montana City,"2,735"
+Wolf Point,"2,638"
+Lakeside,"2,463"
+Lame Deer,"2,231"
+Townsend,"2,224"
+East Missoula,"2,162"
+Colstrip,"2,094"
+Three Forks,"2,084"
+Columbus,"2,069"
+Pablo,"2,037"
+Red Lodge,"2,032"
+Malta,"2,031"
+Crow Agency,"1,993"
+Stevensville,"1,959"
+King Arthur Park,"1,951"
+Clancy,"1,902"
+Manhattan,"1,884"
+West Glendive,"1,868"
+Choteau,"1,826"
+Ronan,"1,785"
+Baker,"1,763"
+Big Timber,"1,752"
+Helena West Side,"1,743"
+Frenchtown,"1,734"
+Sun Prairie,"1,728"
+Roundup,"1,708"
+Plentywood,"1,660"
+East Helena,"1,647"
+Corvallis,"1,604"
+Seeley Lake,"1,566"
+Forsyth,"1,562"
+Thompson Falls,"1,551"
+Eureka,"1,447"
+Fort Belknap Agency,"1,431"
+Chinook,"1,421"
+Fort Benton,"1,396"
+South Browning,"1,392"
+Helena Flats,"1,296"
+Marion,"1,219"
+Bonner-West Riverside,"1,199"
+Somers,"1,169"
+Plains,"1,156"
+Hays,"1,150"
+White Sulphur Springs,"1,123"
+Lincoln,"1,096"
+Harlowton,"1,096"
+West Yellowstone,"1,096"
+Wye,"1,078"
+Park City,"1,065"
+Scobey,"1,059"
+Boulder,"1,033"
+Churchill,"1,031"
+Fairview,"1,027"
+Philipsburg,"1,025"
+Florence,"1,000"
+Whitehall,966
+Rocky Boy West,952
+Troy,925
+Pinesdale,914
+Bridger town,903
+Pray,889
+St. Ignatius,888
+Harlem,881
+Absarokee,860
+Browning,851
+Vaughn,840
+Sheridan,840
+Gardiner,831
+Gallatin Gateway,825
+Shepherd,825
+Trego,824
+Poplar,817
+Clinton,811
+Pioneer Junction,811
+Ulm,790
+Victor,773
+Ashland,758
+Superior,756
+Black Eagle,752
+Chester,749
+Arlee,725
+Muddy,709
+Big Sandy,708
+Wheatland,705
+Fairfield,699
+Ennis,673
+Piltzville,672
+South Hills,669
+Woods Bay,643
+White Haven,639
+Hot Springs,618
+Havre North,612
+Darby,609
+Parker School,608
+Hungry Horse,607
+Culbertson,599
+Joliet,592
+Cascade,574
+Wibaux,563
+Huntley,561
+Worden,550
+Evaro,545
+Batavia,535
+Belt,534
+Valier,529
+Ponderosa Pines,520
+Pryor,518
+Lewistown Heights,509
+Carlton,508
+Lodge Grass,502
+Busby,496
+St. Mary,491
+Alberton,489
+Lindisfarne,485
+Heart Butte,484
+Terry,484
+Circle,481
+Broadus,455
+Finley Point,454
+Sangrey,443
+Frazer,440
+Jefferson City,438
+Spokane Creek,422
+Ekalaka,419
+The Silos,415
+Beaver Creek,415
+Fortine,404
+Riverbend,395
+St. Pierre,395
+South Glastonbury,393
+Martin City,382
+St. Marie,373
+Fromberg,372
+Sunburst,369
+Kila,368
+St. Regis,368
+Basin,366
+Jordan,366
+Brockton,365
+Rocky Boy's Agency,350
+Emigrant,340
+Ballantine,338
+Rader Creek,338
+Turah,338
+Coram,338
+Drummond,337
+Froid,336
+Lodge Pole,335
+Rudyard,333
+Boneau,332
+Fallon,330
+Savage,326
+Azure,325
+Yaak,322
+East Glacier Park Village,311
+Simms,310
+Dixon,309
+Joplin,298
+Starr School,291
+Denton,289
+Hinsdale,287
+Clyde Park,286
+Condon,282
+Ryegate,281
+Herron,280
+Rockvale,278
+Plevna,278
+Roberts,276
+Heron,273
+Trout Creek,273
+Nashua,270
+Wineglass,267
+Saco,257
+Bear Dance,255
+Charlo,249
+Wilsall,243
+Hillside Colony,241
+Stanford,241
+Dutton,239
+Bull Lake,239
+Augusta,233
+Twin Creeks,233
+Kings Point,233
+Springhill,231
+Medicine Lake,230
+Belfry,229
+Hysham,227
+Willow Creek,227
+York,227
+Highwood,225
+Rhodes,225
+Lima,224
+Klein,223
+Riverview Colony,220
+Gildford,218
+Swan Lake,211
+Reed Point,210
+Moore,207
+Richey,206
+Twin Bridges,205
+Sand Coulee,204
+Fort Shaw,203
+Geraldine,202
+Jette,200
+Winnett,199
+Crane,197
+Power,197
+Elliston,197
+Babb,193
+Wyola,191
+Ravalli,191
+Fort Peck,190
+Westby,190
+Hobson,185
+Corwin Springs,183
+Fort Smith,182
+Noxon,181
+Rimrock Colony,181
+McAllister,176
+Gallatin River Ranch,174
+Winifred,173
+Toston,172
+Lavina,168
+Unionville,167
+Amsterdam,165
+Broadview,161
+Elmo,159
+Custer,158
+Conner,158
+Paradise,157
+Bearcreek,156
+Kerr,156
+Stockett,151
+Little Browning,151
+Montaqua,149
+Box Elder,149
+Camp Three,148
+Virginia City,148
+Avon,147
+Bainville,147
+Dodson,142
+Bridger CDP,141
+Lonepine,140
+West Glacier,137
+Rollins,137
+Pony,136
+Saddle Butte,135
+Alder,135
+Roy,134
+Turtle Lake,133
+Pine Creek,132
+Wisdom,132
+Rocky Point,129
+Kevin,127
+Edgar,125
+Dupuyer,125
+Kingsbury Colony,124
+Fishtail,123
+Hingham,123
+Dayton,122
+St. Xavier,121
+New Rockport Colony,117
+Rapelje,117
+Fox Lake,115
+Judith Gap,115
+Grass Range,114
+Little Bitterroot Lake,114
+Olney,113
+Winston,112
+Greycliff,108
+Rexford,107
+New Miami Colony,104
+Birney,103
+Silver Gate,102
+Sedan,101
+Kicking Horse,101
+Melstone,99
+Tracy,98
+Gibson Flats,98
+Sula,98
+Helmville,97
+Marysville,97
+Loma,97
+Nibbe,96
+Cyr,96
+Weeksville,96
+Turner,95
+Forest Hill Village,94
+Eagle Creek Colony,93
+Brady,92
+Big Stone Colony,92
+Carter,90
+Garrison,89
+Argenta,88
+Outlook,85
+Maxville,84
+Cooke City,84
+Brandon,83
+Rimini,82
+Big Arm,82
+Glen,81
+West Havre,81
+Opheim,80
+Happys Inn,79
+Maverick Mountain,79
+Camas,77
+Whitewater,76
+Zurich,74
+Sylvanite,73
+Silver Star,72
+Essex,72
+Old Agency,69
+Hebgen Lake Estates,66
+Geyser,66
+Radersburg,64
+Hardy,63
+Sweet Grass,60
+Ovando,57
+Brooks,56
+Huson,56
+Raynesford,56
+Rosebud,55
+Canyon Creek,55
+West Kootenai,55
+Acton,55
+De Borgia,53
+Vida,52
+Kremlin,51
+Inverness,50
+Pondera Colony,50
+Flaxville,49
+Fox,49
+Fords Creek Colony,49
+Martinsdale Colony,47
+Jardine,47
+Martinsdale,44
+Wise River,44
+Ayers Ranch Colony,44
+Neihart,44
+Grant,43
+Lake Mary Ronan,42
+Moccasin,42
+Luther,42
+Midway Colony,41
+Biddle,41
+Antelope,40
+Sun River,40
+King Ranch Colony,40
+Redstone,38
+Santa Rita,38
+Craig,38
+Blackfoot,37
+Riceville,37
+Potomac,35
+Cardwell,35
+Nye,33
+Harrison,33
+Reserve,31
+Zortman,31
+Musselshell,31
+North Harlem Colony,31
+Shawmut,30
+Boyd,29
+Windham,29
+Twodot,27
+Pinnacle,27
+Polebridge,26
+Norris,25
+Hogeland,25
+Lakeview,25
+Pompeys Pillar,24
+Gilman,24
+Roscoe,24
+Sage Creek Colony,23
+Stryker,23
+Alzada,23
+Landusky,22
+Glacier Colony,22
+Square Butte,22
+Floweree,22
+Wolf Creek,21
+Springdale,20
+Haugan,19
+Saltese,18
+Monarch,18
+Logan,17
+Silesia,16
+Gildford Colony,15
+Sapphire Ridge,15
+Bynum,14
+Warm Spring Creek,14
+Lindsay,12
+Jackson,12
+Dewey,12
+Surprise Creek Colony,12
+Utica,10
+Danvers,10
+Homestead,10
+Brockway,9
+Whitlash,9
+Birch Creek Colony,8
+Centerville,7
+Duncan Ranch Colony,7
+Snowslip,7
+Peerless,7
+Hall,7
+Dell,7
+Jeffers,7
+Pendroy,7
+Racetrack,6
+Whitetail,6
+Bloomfield,5
+Niarada,a
